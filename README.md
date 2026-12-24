@@ -1,4 +1,4 @@
-# PhytoScope
+# PhytoScope 1.0
 
 <img src="fig/phytoscope_logo.png" alt="PhytoScope logo" width="120" align="right">
 
@@ -6,7 +6,7 @@ PhytoScope is a local desktop app for browsing plant genome annotations, inspect
 
 ## Download and run
 
-Download [PhytoScope for Windows x64](https://github.com/omixcore/phytoscope/releases/download/v0.0.1/PhytoScope-Windows-0.0.1.zip). Check the archive against [SHA256SUMS.txt](https://github.com/omixcore/phytoscope/releases/download/v0.0.1/SHA256SUMS.txt), extract the ZIP, and run `PhytoScope.exe` from the extracted folder. Java is included.
+Open [GitHub Releases](https://github.com/omixcore/phytoscope/releases) and select **v1.0**. Download `PhytoScope-Windows-1.0.zip` and `SHA256SUMS.txt` from the same release. Check the archive against the checksum, extract the ZIP, and run `PhytoScope.exe` from the extracted folder. Java is included.
 
 ## Overview
 
@@ -27,7 +27,7 @@ Use JDK 21. On Windows, use `mvnw.cmd` in place of `sh mvnw`.
 
 ```sh
 sh mvnw clean package
-java -jar target/phytoscope-0.0.1.jar
+java -jar target/phytoscope-1.0.jar
 ```
 
 To launch from IntelliJ, set both the project SDK and the Maven runner JRE to JDK 21. Run `clean javafx:run` in the Maven tool window. From Windows PowerShell, the equivalent command is `.\mvnw.cmd clean javafx:run`.
